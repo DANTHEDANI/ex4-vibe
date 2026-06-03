@@ -1,0 +1,127 @@
+{
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\__init__.py": {
+    "mtime": 1780499697.796188,
+    "ast_hash": "e74bf7994cb7485a5e0bbc7c240fc121",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\agent.py": {
+    "mtime": 1780499697.797702,
+    "ast_hash": "5aac695151d0a7d6ef790e7711b14a63",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\compaction.py": {
+    "mtime": 1780499697.79933,
+    "ast_hash": "8b90a302250a9780f898b329f643506a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\knowledge\\rag.py": {
+    "mtime": 1780499697.8013585,
+    "ast_hash": "057adf9d45cb14dee37ec1f092d7a9e9",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\llm\\anthropic_client.py": {
+    "mtime": 1780499697.8033557,
+    "ast_hash": "1eb353c08c823c2ccd63321068605bd1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\llm\\base.py": {
+    "mtime": 1780499697.8033557,
+    "ast_hash": "8aabba7361f8e71460e21e3a88d0c97b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\llm\\gemini_client.py": {
+    "mtime": 1780499697.804866,
+    "ast_hash": "8fcb98d16a7ac8057264c3f3591d8202",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\llm\\openai_compatible.py": {
+    "mtime": 1780499697.8055234,
+    "ast_hash": "3bfaa12148ce458a1ed5ec21434dc33b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\llm\\response.py": {
+    "mtime": 1780499697.806538,
+    "ast_hash": "36eff63d6a009126b5ec96764d4b4ab6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\memory\\manager.py": {
+    "mtime": 1780499697.8090582,
+    "ast_hash": "fd778bb67416487912b014721c8d7613",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\memory\\storage.py": {
+    "mtime": 1780499697.8100677,
+    "ast_hash": "de636053d3c3dc5c0235e3d36a3ae5a0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\persistent_agent.py": {
+    "mtime": 1780499697.811066,
+    "ast_hash": "c9144cc2f3415ce5e76eb972e9a08fdf",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\__init__.py": {
+    "mtime": 1780499697.8120663,
+    "ast_hash": "54b045e2d923109a173a2210170fe3a0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\chunker.py": {
+    "mtime": 1780499697.8130655,
+    "ast_hash": "94163a46c0424f28004ec7c8b50d27c6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\dense.py": {
+    "mtime": 1780499697.8130655,
+    "ast_hash": "1150713d8a79d09a4a22b02ab8336423",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\fusion.py": {
+    "mtime": 1780499697.8140655,
+    "ast_hash": "c28abedd6afc412fefb1d12ade56b5dc",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\reranker.py": {
+    "mtime": 1780499697.8140655,
+    "ast_hash": "18ffce12d8358575d23c2236444e1304",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\retriever.py": {
+    "mtime": 1780499697.8150704,
+    "ast_hash": "f6b2ddcf2081d3a1f90d2ac3da738457",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\retrieval\\sparse.py": {
+    "mtime": 1780499697.8150704,
+    "ast_hash": "329897453235676306f8bc9b7f5fd3cc",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\session_store.py": {
+    "mtime": 1780499697.8160768,
+    "ast_hash": "4b5535ea49094ceb090f264cb88507de",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\skill_loader.py": {
+    "mtime": 1780499697.8160768,
+    "ast_hash": "0f508b32a6f29c25291e00b51ddefc10",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\skillhub.py": {
+    "mtime": 1780499697.8175824,
+    "ast_hash": "cdac117e9f7d815e3e314a7fc5cf36e4",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\stt.py": {
+    "mtime": 1780499697.8181002,
+    "ast_hash": "04ee50d9749b9cea50d2cc72136c0ade",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\tools.py": {
+    "mtime": 1780499697.8181002,
+    "ast_hash": "aab63ea8d973671c2e32b7c765625947",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\danie\\Documents\\VIBE_CODING\\ex4-vibe\\PythonClaw\\pythonclaw\\core\\utils.py": {
+    "mtime": 1780499697.8191075,
+    "ast_hash": "2e868d69f8c2e9cd07410b0b5c68b173",
+    "semantic_hash": ""
+  }
+}
