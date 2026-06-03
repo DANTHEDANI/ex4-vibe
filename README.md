@@ -6,15 +6,14 @@
 
 ### שלב ה"לפני"
 הרצנו את מנוע ה-GRAPHIFY על תיקיית ה-`core` של PythonClaw, המכילה את מערכת ה-Skills. הגרף נטען ל-Obsidian וזיהה את המבנה ההתחלתי.
-*(המשתמש מתבקש להוסיף כאן את צילום מסך ה"לפני" מתוך ה-Obsidian)*
-![לפני](assets/before_graph.png)
+<img width="839" height="709" alt="image" src="https://github.com/user-attachments/assets/c378b7dc-5df7-4143-8895-39dcd652179c" />
+
 
 ניתן לראות בגרף צווארי בקבוק וריבוי קשרים סבוכים (High Coupling) סביב `skill_loader.py` ו-`skillhub.py`.
 
 ### שלב ה"אחרי"
 לאחר שהסוכן פעל במרחב הפעולות (פיצול, איחוד וחיווט מחדש), נוצר מבנה אופטימלי עם מינימום תלויות מעגליות.
-*(המשתמש מתבקש להוסיף כאן את צילום מסך ה"אחרי" מתוך ה-Obsidian)*
-![אחרי](assets/after_graph.png)
+<img width="830" height="707" alt="image" src="https://github.com/user-attachments/assets/453c5fa4-3246-466a-8abd-5dfc0fea9ee7" />
 
 ## 2. ניתוח מדדי השיפור (Metric & Ablation Analysis) 📈
 
@@ -24,7 +23,8 @@
 פונקציית התמורה שלנו התבססה על:
 `Reward = Modularity + Cohesion - Coupling_Penalty`
 
-![Reward Plot](../results/reward_plot.png)
+<img width="719" height="512" alt="image" src="https://github.com/user-attachments/assets/62b8eb63-6d84-4670-b990-6dcf4e80e808" />
+
 
 המדדים המספריים מראים כי:
 * **מודולריות (Modularity)** השתפרה לאורך האימון.
